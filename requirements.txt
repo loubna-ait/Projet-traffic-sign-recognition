@@ -1,0 +1,26 @@
+# Image Processing
+opencv-python
+
+# Data Manipulation
+numpy
+pandas
+
+# Deep Learning
+tensorflow
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Model Evaluation
+scikit-learn
+
+# User Interface
+streamlit
+
+# Image Display
+Pillow
+
+# Jupyter Notebook
+jupyter
+ipykernel
