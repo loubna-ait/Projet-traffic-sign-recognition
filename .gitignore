@@ -2,4 +2,5 @@
 .venv
 .env
 # Datasets
-dataset/
+dataset/Test
+dataset/Train
